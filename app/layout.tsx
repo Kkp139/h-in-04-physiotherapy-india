@@ -2,22 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "ActiveCare Physiotherapy | Back Pain, Sports Injury, Knee Pain | Ahmedabad",
-  description:
-    "Expert physiotherapy for back pain, knee pain, sports injuries & post-surgery rehab. BPT MPT qualified therapists. Home visits available. Book now.",
-  keywords:
-    "physiotherapy Ahmedabad, back pain treatment Gujarat, sports injury rehab, knee pain physiotherapy, post surgery rehabilitation, home physiotherapy visit",
-  openGraph: {
-    title: "ActiveCare Physiotherapy | Back Pain, Sports Injury, Knee Pain | Ahmedabad",
-    description:
-      "Expert physiotherapy for back pain, knee pain, sports injuries & post-surgery rehab. BPT MPT qualified therapists. Home visits available.",
-    type: "website",
-    locale: "en_IN",
-  },
-  other: {
-    "geo.region": "IN-GJ",
-    "geo.placename": "Ahmedabad",
-  },
+  title: "Professional Services | India & Australia",
+  description: "Premium professional services delivered with excellence.",
 };
 
 export default function RootLayout({
@@ -26,7 +12,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en-IN">
+    <html lang="en">
+      <head>
+        <link
+          href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet"
+        />
+      </head>
       <body>{children}</body>
     </html>
   );
